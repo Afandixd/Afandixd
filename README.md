@@ -30,12 +30,14 @@ Currently exploring backend development, system integration, and infrastructure.
 
 ### tools & technologies
 
+<h4>tech stack</h4>
 <p align="left">
   <img src="https://skillicons.dev/icons?i=php,laravel,js,nodejs,react,html,css,bootstrap" />
 </p>
 
+<h4>skiils<h4>
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,redis,docker,nginx,rabbitmq,graphql" />
+  <img src="https://skillicons.dev/icons?i=mysql,redis,docker,nginx,rabbitmq" />
 </p>
 
 <p align="left">
