@@ -31,11 +31,11 @@ Currently exploring backend development, system integration, and infrastructure.
 ### tools & technologies
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=php,laravel,js,nodejs,react,html,css,bootstrap" />
+  <img src="https://skillicons.dev/icons?i=php,laravel,js,react,html,css,bootstrap" />
 </p>
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,redis,docker,nginx,rabbitmq" />
+  <img src="https://skillicons.dev/icons?i=mysql,docker,nginx,rabbitmq" />
 </p>
 
 <p align="left">
